@@ -1,20 +1,20 @@
 # Backend Development Coursework
 
-A structured collection of practical exercises, lecture demonstrations, and assignments related to backend web development. The repository includes JavaScript/Node.js, Express, Python web frameworks, browser storage, databases, REST APIs, and containerization.
+A structured collection of practical exercises, lecture demonstrations, and assignments related to backend web development. Practical folder names follow the experiment naming style used in the reference repository where applicable.
 
 ## Repository structure
 
 ```text
 .
 ├── Lab/
-│   ├── Exp_1/
+│   ├── Experiment1/
 │   ├── experiment5/
 │   ├── experiment7_8/
 │   ├── Lab_12/
 │   ├── Lab_13/
 │   ├── Experiment13B/
 │   ├── Experiment15/
-│   └── LabViva2/
+│   └── Labviva2/
 ├── Theory/
 │   ├── Assignment-1-Notes-Manager/
 │   ├── L01-Node.js-Basics/
@@ -40,25 +40,24 @@ A structured collection of practical exercises, lecture demonstrations, and assi
 
 ## Getting started
 
-### Requirements
-Install the tools needed by the exercise you want to run:
+Install the tools required by the selected practical:
 - Node.js 18+ and npm for JavaScript projects
 - Python 3.10+ and pip for Flask/FastAPI projects
 - Docker Desktop for the Docker practical
 - Visual Studio Code or another code editor
 
-### Node.js project
-Open the selected folder in a terminal and run:
+### Node.js
+Open the relevant practical folder and run:
 
 ```bash
 npm install
 npm start
 ```
 
-If the folder does not define a start script, follow its README or run the specified entry-point file with Node.js.
+Check the folder-level README if its start command differs.
 
-### Python project
-Create and activate a virtual environment, then install the folder's requirements:
+### Python
+Create and activate a virtual environment, install dependencies, and run the entry point specified in that practical's README:
 
 ```bash
 python -m venv .venv
@@ -66,10 +65,8 @@ pip install -r requirements.txt
 python app.py
 ```
 
-The exact start command may differ by project; use the folder-level README.
-
 ### Docker practical
-From `Lab/LabViva2`:
+From `Lab/Labviva2`:
 
 ```bash
 docker build -t backend-demo .
@@ -78,11 +75,11 @@ docker run --rm -p 3000:3000 backend-demo
 
 ## Documentation and verification
 
-The [coursework index](docs/COURSEWORK-INDEX.md) links to the individual practicals. Read each folder's README before running it. Run and verify each project locally, then add your own genuine screenshots and observations.
+See [Coursework Index](docs/COURSEWORK-INDEX.md) for the practical and theory folder list. Run each project locally and add genuine screenshots and observations after verifying it.
 
-## Academic integrity and status
+## Status and academic integrity
 
-This repository uses common backend-development topics as a study and coursework reference. The added examples are independently written learning implementations. Folder coverage does not guarantee that every item matches the instructor's official experiment list. Confirm required experiment numbering and submission criteria with the course instructor.
+The added examples are independently prepared learning implementations based on common backend-development topics. Folder coverage does not guarantee that every item matches the instructor's official experiment list. Confirm exact requirements and numbering with the instructor. No practical is described as locally verified until it has actually been run.
 
 ## Repository hygiene
 
