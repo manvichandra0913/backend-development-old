@@ -1,12 +1,12 @@
 # Coursework Index
 
-This index maps the practical and theory work currently stored in this repository. Each folder contains its own source files and, where available, setup instructions.
+This index maps the practical and theory work currently stored in this repository. Practical folder names follow the experiment naming style used in the reference repository where applicable.
 
 ## Practical labs
 
 | Folder | Topic |
 |---|---|
-| `Lab/Exp_1` | Introductory HTML exercise |
+| `Lab/Experiment1` | Introductory HTML exercise |
 | `Lab/experiment5` | Express routes, middleware, URL parameters, and JSON |
 | `Lab/experiment7_8` | Browser localStorage and sessionStorage |
 | `Lab/Lab_12/Part_A` | Node.js application with EJS views |
@@ -14,7 +14,7 @@ This index maps the practical and theory work currently stored in this repositor
 | `Lab/Lab_13/Part_A` | Structured authentication application with controllers, middleware, models, and routes |
 | `Lab/Experiment13B` | REST API with CRUD operations and JSON-file persistence |
 | `Lab/Experiment15` | Flask and SQLite student manager |
-| `Lab/LabViva2` | Dockerfile and containerized Node.js server |
+| `Lab/Labviva2` | Dockerfile and containerized Node.js server |
 
 ## Theory and lecture exercises
 
@@ -40,4 +40,4 @@ This index maps the practical and theory work currently stored in this repositor
 
 ## Progress note
 
-The index describes the files available in the repository. It is not a claim that every exercise has been run or verified on the student's computer. Some practical folders are independent learning implementations added to broaden the topic coverage; confirm the official course requirements with the instructor when possible.
+This index describes the files available in the repository. It does not claim that every exercise has been run or verified on the student's computer. The existing Lab 12 and Lab 13 folders have been retained to preserve your earlier coursework. Added practicals are independently written learning examples based on the topics visible in the reference repository. Confirm exact experiment numbering and requirements with the instructor.
