@@ -1,6 +1,6 @@
-# Backend Development Portfolio
+# Backend Development Coursework
 
-A hands-on collection of backend development labs, lecture exercises, and assignments. This repository is maintained as a learning portfolio: each topic is organized with source code and, where useful, setup notes and explanations.
+A structured collection of practical exercises, lecture demonstrations, and assignments related to backend web development. The repository includes JavaScript/Node.js, Express, Python web frameworks, browser storage, databases, REST APIs, and containerization.
 
 ## Repository structure
 
@@ -8,12 +8,13 @@ A hands-on collection of backend development labs, lecture exercises, and assign
 .
 ├── Lab/
 │   ├── Exp_1/
+│   ├── experiment5/
+│   ├── experiment7_8/
 │   ├── Lab_12/
-│   │   ├── Part_A/
-│   │   ├── Part_B/
-│   │   └── Report.md
-│   └── Lab_13/
-│       └── Part_A/
+│   ├── Lab_13/
+│   ├── Experiment13B/
+│   ├── Experiment15/
+│   └── LabViva2/
 ├── Theory/
 │   ├── Assignment-1-Notes-Manager/
 │   ├── L01-Node.js-Basics/
@@ -21,75 +22,70 @@ A hands-on collection of backend development labs, lecture exercises, and assign
 │   ├── L05-RESTful-APIs-FastAPI/
 │   ├── L06-Session-Control/
 │   └── L07-Web-Storage/
-└── README.md
+└── docs/
+    └── COURSEWORK-INDEX.md
 ```
 
 ## Topics covered
 
-### Node.js and Express
-- Creating a basic Node.js server
-- Defining multiple routes
-- Working with JSON data
-- Returning HTML responses
-- Rendering dynamic pages with EJS
-- Handling form and user-related routes
-
-### Python backend development
-- Flask application basics
-- Routes and JSON request/response handling
-- FastAPI fundamentals and REST-style endpoints
-
-### Web application concepts
-- HTTP requests and responses
-- Query strings
-- Cookies and sessions
-- JSON, local storage, and session storage
-- Authentication flow, routes, middleware, and database connection patterns
+- Node.js servers and Express routing
+- HTTP methods, middleware, URL parameters, and JSON
+- EJS templating and HTML responses
+- Flask and FastAPI fundamentals
+- REST API design and CRUD operations
+- Cookies, sessions, localStorage, and sessionStorage
+- SQLite database connectivity
+- Authentication application structure
+- Docker images and containers
 
 ## Getting started
 
 ### Requirements
-Install the tools required by the specific exercise:
-- Node.js and npm for JavaScript projects
-- Python 3 for Flask/FastAPI exercises
-- A code editor such as Visual Studio Code
+Install the tools needed by the exercise you want to run:
+- Node.js 18+ and npm for JavaScript projects
+- Python 3.10+ and pip for Flask/FastAPI projects
+- Docker Desktop for the Docker practical
+- Visual Studio Code or another code editor
 
-### Run a Node.js exercise
+### Node.js project
+Open the selected folder in a terminal and run:
 
-1. Open the required exercise folder in the terminal.
-2. Install its dependencies if a `package.json` is present:
+```bash
+npm install
+npm start
+```
 
-   ```bash
-   npm install
-   ```
+If the folder does not define a start script, follow its README or run the specified entry-point file with Node.js.
 
-3. Run the command specified in that folder's `package.json`. For a simple server file, this may be:
+### Python project
+Create and activate a virtual environment, then install the folder's requirements:
 
-   ```bash
-   node server.js
-   ```
+```bash
+python -m venv .venv
+pip install -r requirements.txt
+python app.py
+```
 
-4. Open the local URL printed in the terminal.
+The exact start command may differ by project; use the folder-level README.
 
-### Run a Python exercise
+### Docker practical
+From `Lab/LabViva2`:
 
-1. Open the exercise folder.
-2. Install the dependencies listed in its `requirements.txt`, if provided:
+```bash
+docker build -t backend-demo .
+docker run --rm -p 3000:3000 backend-demo
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Documentation and verification
 
-3. Start the application using the framework's development command or the instructions in that exercise.
+The [coursework index](docs/COURSEWORK-INDEX.md) links to the individual practicals. Read each folder's README before running it. Run and verify each project locally, then add your own genuine screenshots and observations.
 
-> Each folder may have its own dependencies and run command. Check its README or package configuration before running it.
+## Academic integrity and status
 
-## Learning approach
+This repository uses common backend-development topics as a study and coursework reference. The added examples are independently written learning implementations. Folder coverage does not guarantee that every item matches the instructor's official experiment list. Confirm required experiment numbering and submission criteria with the course instructor.
 
-The repository is organized around small, focused exercises. The goal is to understand what each program does, run it locally, make changes, and document the outcome. Code and explanations will be improved as the coursework progresses.
+## Repository hygiene
 
-## Notes
-
-- Do not commit real passwords, API keys, database credentials, or private environment files.
-- Use the provided `.env.example` as a template where applicable.
-- Generated dependencies such as `node_modules`, virtual environments, and cache files should remain out of version control.
+- Never commit real passwords, API keys, or private `.env` files.
+- Use `.env.example` for placeholder configuration.
+- Keep dependencies, virtual environments, and cache files out of version control.
