@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Storage Demo</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 18px;line-height:1.5}
+    section{border:1px solid #ddd;border-radius:10px;padding:18px;margin:18px 0}
+    input{width:100%;box-sizing:border-box;padding:10px;margin:8px 0}
+    button{padding:9px 13px;margin:4px 6px 4px 0;cursor:pointer}
+    output{display:block;min-height:24px;overflow-wrap:anywhere;color:#245}
+  </style>
+</head>
+<body>
+  <h1>Browser Web Storage</h1>
+  <p>This page compares persistent local storage with tab-session storage.</p>
+
+  <section>
+    <h2>localStorage</h2>
+    <label for="localNote">Persistent note</label>
+    <input id="localNote" placeholder="Write a note">
+    <button id="saveLocal">Save locally</button>
+    <button id="clearLocal">Clear local note</button>
+    <output id="localStatus" aria-live="polite"></output>
+  </section>
+
+  <section>
+    <h2>sessionStorage</h2>
+    <label for="sessionNote">Temporary note</label>
+    <input id="sessionNote" placeholder="Write a temporary note">
+    <button id="saveSession">Save for this tab</button>
+    <button id="clearSession">Clear session note</button>
+    <output id="sessionStatus" aria-live="polite"></output>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
